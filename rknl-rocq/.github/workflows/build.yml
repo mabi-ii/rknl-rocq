@@ -1,0 +1,30 @@
+name: build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        image:
+          - coqorg/coq:8.18
+          - coqorg/coq:8.20
+          - rocq/rocq-prover:9.0
+    steps:
+      - uses: actions/checkout@v4
+      - uses: coq-community/docker-coq-action@v1
+        with:
+          custom_image: ${{ matrix.image }}
+          custom_script: |
+            startGroup "Build"
+              sudo chown -R $(id -u):$(id -g) .
+              make -j2
+            endGroup
+            startGroup "Axiom audit"
+              make sanity
+            endGroup

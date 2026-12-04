@@ -1,0 +1,14 @@
+-Q theories RKNL
+-arg -w
+-arg -notation-overridden,-deprecated-syntactic-definition
+
+theories/Prelude/Sum.v
+theories/Framework/Potential.v
+theories/Framework/Store.v
+theories/Lambda/Terms.v
+theories/RKNL/Machine.v
+theories/RKNL/Invariants.v
+theories/RKNL/Complexity.v
+theories/RKNL/Progress.v
+theories/RKNL/Exec.v
+theories/RKNL/Examples.v

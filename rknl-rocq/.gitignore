@@ -1,0 +1,13 @@
+*.vo
+*.vos
+*.vok
+*.glob
+*.aux
+.*.aux
+*.d
+Makefile.coq
+Makefile.coq.conf
+.lia.cache
+.nia.cache
+.coqdeps.d
+test/sanity.log
