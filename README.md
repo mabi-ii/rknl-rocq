@@ -16,8 +16,7 @@ bilinear in the number of β-steps and the size of the input term.  This
 development verifies that argument, makes the invariants it relies on
 explicit, and reproduces the paper's example execution (Table 2) and
 empirical step counts (Table 3) on the formal machine.  See `LOG.md` for
-the detailed correspondence with the paper and for the gaps and
-imprecisions found.
+the detailed correspondence with the paper.
 
 ## Main results
 
@@ -40,8 +39,7 @@ Corollary rknl_bilinear_size : forall t0 ls k',
 Theorem progress : forall t0 k, Inv t0 k -> final k \/ exists r k', step r k k'.
 ```
 
-All theorems are closed under the global context (no axioms, no
-`Admitted`).  `make sanity` checks this mechanically: it runs
+All theorems are closed under the global context.  `make sanity` checks this mechanically: it runs
 `Print Assumptions` on the 25 headline results in `test/Sanity.v` and
 fails unless every one of them is axiom-free.
 
