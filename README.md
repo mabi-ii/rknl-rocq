@@ -1,6 +1,5 @@
 # rknl-rocq — a verified complexity analysis of the RKNL abstract machine
 
-[![build](https://github.com/mabi-ii/rknl-rocq/actions/workflows/build.yml/badge.svg)](https://github.com/mabi-ii/rknl-rocq/actions/workflows/build.yml)
 
 A Coq/Rocq formalization of the complexity results of
 
